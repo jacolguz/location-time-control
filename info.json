@@ -1,0 +1,12 @@
+{
+  "name": "location-time-control",
+  "version": "1.0.0",
+  "title": "Location & Time Control",
+  "author": "jacolguz",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.25",
+    "? space-age"
+  ],
+  "description": "Planetary clock, current location, game speed control and simulation pause in a compact, customizable, vanilla-style interface. Supports remote view, space platforms, Space Age and multiplayer. Lightweight and UPS-friendly."
+}

@@ -1,0 +1,30 @@
+name: Lua tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Install Lua 5.2
+        run: sudo apt-get update && sudo apt-get install -y lua5.2
+      - name: Check Lua syntax
+        run: |
+          for file in *.lua scripts/*.lua tests/*.lua; do
+            luac5.2 -p "$file"
+          done
+      - name: Run clock scheduler tests
+        run: lua5.2 tests/clock.lua
+      - name: Run functional mock tests
+        run: lua5.2 tests/mock.lua

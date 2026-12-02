@@ -1,0 +1,27 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-02
+  Major Features:
+    - Initial public release of Location & Time Control for Factorio 2.1.
+    - Compact, customizable interface combining location information, planetary time and simulation controls.
+    - Support for remote view, planets, space platforms, orbital locations and travel destinations.
+    - Planetary clock with fixed and dynamic precision.
+    - Simulation pause and resume, speed adjustment and normal/previous speed toggle.
+  Features:
+    - Configurable simulation speed range from /8 up to x128.
+    - Color-coded simulation speed indicator.
+    - Customizable keyboard shortcuts based on Factorio's native controls.
+    - Optional Factoriopedia access through the location icon.
+    - Individual interface preferences for each player.
+    - Multiplayer support with administrator permissions for simulation controls.
+    - Optional experimental remote camera movement while the simulation is paused.
+    - Simulation recovery button and /ltc-resume command.
+    - Compatibility with Factorio with and without Space Age.
+    - Full in-game localization in 14 languages.
+  Optimizations:
+    - Adaptive clock scheduling based on the next required display update.
+    - Shared clock calculations across players observing the same surface with the same precision.
+    - Conditional registration of per-tick clock events.
+    - Cached GUI references and location information.
+    - GUI updates only when displayed values change.
+    - Lightweight periodic checks with no entity, chunk or unobserved platform scanning.
